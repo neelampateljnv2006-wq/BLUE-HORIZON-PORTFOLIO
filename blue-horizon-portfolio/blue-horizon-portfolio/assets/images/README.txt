@@ -1,0 +1,1 @@
+Put your profile photo here as profile.jpg, then see the comment in about.html.
